@@ -1,0 +1,24 @@
+{
+  "id": "hudie",
+  "name": "蝴蝶影视",
+  "version": "1.0.0",
+  "description": "蝴蝶影视站源 · 电影/电视剧/综艺/动漫/短剧 · 分类、搜索、详情与直连 HLS 播放",
+  "runtime": "js",
+  "api": 1,
+  "adult": true,
+  "hosts": [
+    "www.ahshfshygzc.com",
+    "ahshfshygzc.com",
+    "shandian.dz002.com",
+    "*.dz002.com",
+    "baofeng.60mhw.com",
+    "*.60mhw.com",
+    "*.qqqrst.com",
+    "*.tscjzy.com"
+  ],
+  "capabilities": [
+    "search"
+  ],
+  "baseUrl": "https://www.ahshfshygzc.com",
+  "allowEmptyCatalog": true
+}
